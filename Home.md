@@ -48,6 +48,5 @@ Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, S
 
 5.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
 
-6.https://www.youtube.com/watch?v=n5OTpJgFdHI ![Xylophone using Arduino and Servos](https://imggmi.com/uploaded/2019/2/6/0f743675d223e43e917f1cb5e7045e36-full.png.html)
-
+6.https://www.youtube.com/watch?v=n5OTpJgFdHI ![Xylophone using Arduino and Servos](https://cdn3.imggmi.com/uploads/2019/2/6/0f743675d223e43e917f1cb5e7045e36-full.png)
  
