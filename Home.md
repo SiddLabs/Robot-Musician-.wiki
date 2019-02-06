@@ -89,30 +89,61 @@ A microphone can be attached to Arduino. So you have to sing in the microphone, 
 
 3.Automatic Guitar Playing Robot 🎸 : One of the most creative projects that exist on robot musician is this great piece of work which is capable of playing whatever tune the user desires to hear , on guitar.
 
-## **Components, subcomponents needed for design**
+# Table of components\parts: :wrench: 
 
-•	DC motor 
-•	Ardunio 
-•	Solar cell 
-•	Battery (for storage) 
-•	Chassis 
-•	Wi-Fi adapter 
-•	360 rotation servo motor 
-•	Micro-Speaker
+S. No. | Components or parts used| Mechanism| Links
+-------|-------------------------|--------------------------------------|-----------
+1|| |
+2|GearBox|Provides arrangement for movement of machine parts (ex. in guitar playing robot)|
+3|9g servo motors| Enables the desired moment at particular angle|
+4|Arduino uno chip| Arduino is a microcontroller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ 
+6|Proximity sensors| It works by creating an electromagnetic field and detecting disturbances| https://en.wikipedia.org/wiki/Proximity_sensor 
+9|Relays|control various appliances and other types of equipment with large current. |https://www.electronicscomp.com/4-channel-5v-relay-module-with-optocoupler?gclid=EAIaIQobChMI-a65kZqo4AIVWCUrCh2riAA0EAYYBSABEgKEAvD_BwE
+11|Stepper motor| It works on the principle of electromagnetism and moves in steps rather than moving continuously| http://www.wikiforu.com/2011/11/stepper-motor-construction-working-and.html 
+12|Connecting wire| Connect the circuits to the relevant parts|
+13|Arduino IDE| Used to program the Arduino chip| https://www.arduino.cc/en/Main/Software 
+14|Solder| Soldering is a process of joining metals or wires by using a metal of a low melting point |http://metalworkinginfo.blogspot.com/p/principles-and-techniques-in-soldering.html 
+15|LED screen| LED screens are made by arranging a series of LED lights very closely|
+16|Switches| It controls the circuits by opening and closing the circuits when needed|
+17|Breadboard| It is a construction base on which connections can be made|
+18|DC motors| It works on the principle that current carrying conductors experience motion inside a magnetic field|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
+19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules 
+
+# Description of components used
+
+## Arduino Uno 
+
+Arduino is one of the most widely used microcontroller chips and kits. Arduino boards have sets of digital and analogue input and output pins. These microcontrollers can be programmed for several purposes.
+
+![Arduino chip](https://upload.wikimedia.org/wikipedia/commons/3/38/Arduino_Uno_-_R3.jpg)
+
+                      Arduino Uno SMD R3
+
+##  Proximity Sensor 
+
+Proximity sensor emits an electromagnetic field and detects any disturbance in the field to check for obstacles nearby. The maximum distance that this sensor can detect is defined "nominal range". Some sensors have adjustments of the nominal range or means to report a graduated detection distance. It can help us create music tone by sensing the moment of a physical object. [39]
+![Proximity sensor](https://upload.wikimedia.org/wikipedia/commons/2/27/Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg)
+
+                                               Infrared Proximity Sensor 
+
+##  Servo motor 
+
+A servo motor is a device which can push or rotate an object. If you want to target at some specific angles or distance, 
+then you use servo motor in missile launcher.this motor is run through servo mechanism. We can get a very high torque servo motor in a small and light weight packages.[41]
+Due to these functions of motors, they are being used in many applications like toy car, RC helicopters and planes, Robotics, Machine etc.
+
+![Servo motor](https://www.hiwin.com/images/100w_r_large.jpg)
+
+                                             Servo Motor
+
+##  DC motor 
+
+A DC motor is a device that converts electrical energy into mechanical energy.
+It is of vital importance for the industry today and is also important for engineers to look into the working principle of DC motor.It runs on direct current power. It works on the principle of electromagnetism.
+It consists of a current carrying coil which rotates under the influence of an electromagnetic field.[43]
+
+![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
+
+                                                  Parts of a DC Motor
 
 ### **Working Principle**
-
-DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
-
-Ardunio: The Arduino Uno board is a microcontroller based on the ATmega328. It has 14 digital input/output pins in which 6 can be used as PWM outputs, a 16 MHz ceramic resonator, an ICSP header, a USB connection, 6 analog inputs, a power jack, and a reset button. This contains all the required support needed for a microcontroller.
-
-Solar cell: When light reaches the p-n junction, the light photons can quickly enter in the junction, through the very thin p-type layer. The light energy, in the form of photons, supplies sufficient energy to the junction to create some electron-hole pairs.
-
-Wifi adapter: Wi-Fi is a high-speed internet connection and network connection without the use of any cables or wires. The wireless network is operating three essential elements that are radio signals, antenna, and router. The radio waves are keys which make the Wi-Fi networking possible.
-
-Servo motor: A servo motor is an electrical device which can push or rotate an object with high precision. If you want to rotate an object at some specific angles or distance, then you use a servo motor. It is just made up of the simple motor which runs through servo mechanism. If the motor is used is DC powered then it is called DC servo motor, and if it is AC powered motor then it is called AC servo motor. We can get a very high torque servo motor in small and lightweight packages. Due to these features, they are being used in many applications like a toy car
-
-Battery: A battery is a device, which consists of various voltaic cells. Each voltaic cell consists of two half cells connected in series by a conductive electrolyte holding anions and cations. One half-cell includes electrolyte and the electrode to which anions move, i.e. the anode or negative electrode; the other half-cell includes electrolyte and the electrode to which cations move, i.e. the cathode or positive electrode.
-
-
-
