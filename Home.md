@@ -61,7 +61,9 @@ Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, S
 9.https://www.instructables.com/id/Arduino-Based-Flute-Player-Machine/ About this project : 
 A project that combines art with engineering. 
 A machine that plays the flute. It controls notes using Arduino. Various tune or song can be programmed on Arduino, which Arduino plays on flute. There is no limit to use the Arduino controls that plays the flute. I tried the following ways to use it to play music 🎵 
-![Smart Flute using Arduino and Servos](https://ibb.co/9cQNdMn)
+
+![Smart Automatic Flute using Arduino&Servos](https://i.ibb.co/jbnTjph/Screen-Shot-2019-02-07-at-3-26-05-AM.png)
+
 Simply coding the song and playing it,
 Playing tones using a Random function. 
 A specific scale and rules can be defined on Arduino, such that it can compose (in realtime) and play a beautiful melody.
