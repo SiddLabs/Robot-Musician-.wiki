@@ -9,14 +9,14 @@ It has been observed in the last few days that there is scarcity of people aroun
 Robots are artificially intelligent machines that are meant to replicate the human brain. It’s 2019 and humans are not nomads anymore unlike the 1800 B.C , everyone is up to work and daily chores 24x7 , thus enabling the need for robots. Moreover people are becoming more inclined towards obtaining entertainment from technology. As we look forward and realize this , it is when Robotic Musician comes into play. Robot Musician is a machine that is designed in order to have these artificially intelligent music artists who can play whatever music the user wants to hear. It's not just normal music but these robots are specially designed to play instruments. They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments. They are usually based upon micro-controllers like Arduino and Raspberry Pi.Just like humans , robots come in every shape and size. Robot Musicians can be portable as well as non-mobile and are capable of playing miniature toy instruments and real life big instruments as well.  
 ![Robot Musician Animated Graphic-art ](https://cdn2.vectorstock.com/i/1000x1000/73/66/robot-musician-playing-guitar-and-singing-into-vector-22647366.jpg)
 
-Benifits of Robot Musician:
+### Benifits of Robot Musician:
 
 1. It reveals the bright and entertaining side of technology.
 1. It can be precise, efficient and supports multitasking.
 1. It can be used by people of almost any age group , from teenagers to adults.
 1. It can have custom tunes which user can select according to preference and play instrument for the same.
 
-Sourses of information-->
+### Sourses of information-->
 
 1.https://www.youtube.com/watch?v=wdEAco2JqkQ A Shimon is a four-armed robot marimba player built at the Georgia Institute of Technology. He uses machine-learning programs, trained on music theory and a wide range of musical styles, to improvise melodies, sometimes playing chord structures that would be physically impossible for humans to hit.
 
@@ -70,12 +70,7 @@ A specific scale and rules can be defined on Arduino, such that it can compose (
 A microphone can be attached to Arduino. So you have to sing in the microphone, Arduino detects the frequency and plays the flute such that it follows whatever note you sing.
 
 
-
-
-
-
-
-**# Existing Solutions 💯 **
+## Existing Solutions 💯
 
 ![Shimon The Robot [2]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon2_384.jpg)
 
