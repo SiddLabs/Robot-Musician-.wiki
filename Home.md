@@ -41,14 +41,14 @@ Program used
 MIDI Editing & Output - FL studio
 Programming - Visual studio 2015, Visual micro, Arduino IDE
 
-3.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
+2.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
 
-4.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
+3.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
 Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA. 
 
-5.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
+4.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
 
-6.https://www.youtube.com/watch?v=n5OTpJgFdHI About this project: Automatic Servo controlled Xylophone 
+5.https://www.youtube.com/watch?v=n5OTpJgFdHI About this project: Automatic Servo controlled Xylophone 
 
  ![Xylophone using Arduino and Servos](https://cdn3.imggmi.com/uploads/2019/2/6/0f743675d223e43e917f1cb5e7045e36-full.png)
  
