@@ -5,9 +5,10 @@
 
 It has been observed in the last few days that there is scarcity of people around the campus who can actually produce catchy tunes for the cultural events which are occasionally held at KLETECH. Also since we have humongous and phenomenal technology all over the campus , why not play with technology to reach the intersection of entertainment , music , technology and Artificial Intelligence. Thus Its need of the hour  to fuse all these , eventually innovating to develop a smart robot musician.
 
+![Robot Musician Animated Graphic-art ](https://cdn2.vectorstock.com/i/1000x1000/73/66/robot-musician-playing-guitar-and-singing-into-vector-22647366.jpg)
+
 ## Intro:
 Robots are artificially intelligent machines that are meant to replicate the human brain. It’s 2019 and humans are not nomads anymore unlike the 1800 B.C , everyone is up to work and daily chores 24x7 , thus enabling the need for robots. Moreover people are becoming more inclined towards obtaining entertainment from technology. As we look forward and realize this , it is when Robotic Musician comes into play. Robot Musician is a machine that is designed in order to have these artificially intelligent music artists who can play whatever music the user wants to hear. It's not just normal music but these robots are specially designed to play instruments. They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments. They are usually based upon micro-controllers like Arduino and Raspberry Pi.Just like humans , robots come in every shape and size. Robot Musicians can be portable as well as non-mobile and are capable of playing miniature toy instruments and real life big instruments as well.  
-![Robot Musician Animated Graphic-art ](https://cdn2.vectorstock.com/i/1000x1000/73/66/robot-musician-playing-guitar-and-singing-into-vector-22647366.jpg)
 
 ### Benifits of Robot Musician 🤖 🎵 🎹 🎸 :
 
