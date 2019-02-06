@@ -1,0 +1,48 @@
+Pertinent information 
+Robot Musician 
+
+Need Statement:
+
+It has been observed in the last few days that there is scarcity of people around the campus who can actually produce catchy tunes for the cultural events which are occasionally held at KLETECH. Also since we have humongous and phenomenal technology all over the campus , why not play with technology to reach the intersection of entertainment , music , technology and Artificial Intelligence. Thus Its need of the hour  to fuse all these , eventually innovating to develop a smart robot musician.
+
+Intro:
+Robots are artificially intelligent machines that are meant to replicate the human brain. It’s 2019 and humans are not nomads anymore unlike the 1800 B.C , everyone is up to work and daily chores 24x7 , thus enabling the need for robots. Moreover people are becoming more inclined towards obtaining entertainment from technology. As we look forward and realize this , it is when Robotic Musician comes into play. Robot Musician is a machine that is designed in order to have these artificially intelligent music artists who can play whatever music the user wants to hear. It's not just normal music but these robots are specially designed to play instruments. They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments. They are usually based upon micro-controllers like Arduino and Raspberry Pi.Just like humans , robots come in every shape and size. Robot Musicians can be portable as well as non-mobile and are capable of playing miniature toy instruments and real life big instruments as well.  
+
+Benifits of Robot Musician:
+
+1.It reveals the bright and entertaining side of technology.
+2.It can be precise, efficient and supports multitasking.
+3.It can be used by people of almost any age group , from teenagers to adults.
+4.It can have custom tunes which user can select according to preference and play instrument for the same.
+
+Sourses of information-->
+
+1.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
+
+ATmega's micro controller and few logic chips helps decoding the MIDI signals and drive the transistor.
+Audio modulated tesla coil operated by passing computer's analog audio signals to interrupter.
+
+Devices used
+Desktop computer HDD Speaker - Intro(Chorus)#1, Verse#3, Hook#2
+42Angle Bipolar Stepper Motor - Intro(Chorus)#3, Verse#2, Bass#2
+3HDD, Solenoid Drum/Cymbals - Drum kit
+Robot Xylophone - Acoustic guitar, Intro(Chorus)#2, Hook#1
+450kV Audio modulated Tesla Coil - Bass#1, Verse#1 
+ATmega8515 based homemade Function generator - Bass#3
+40Mhz HC 2channel 4trace Oscilloscope, 20Mhz Tektronix 2channel Oscilloscope, 90W power supply, Computer SMPS, 2kW Variac, etc.
+
+Program used
+MIDI Editing & Output - FL studio
+Programming - Visual studio 2015, Visual micro, Arduino IDE
+
+2.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
+
+3.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
+Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA. 
+
+4.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
+
+5.
+
+ 
+
