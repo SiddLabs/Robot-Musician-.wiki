@@ -109,7 +109,7 @@ S. No. | Components or parts used| Mechanism| Links
 18|DC motors| It works on the principle that current carrying conductors experience motion inside a magnetic field|https://www.electricaleasy.com/2014/01/basic-working-of-dc-motor.html 
 19|RF Modules| It has a RF transmitter and receiver which helps for wireless communication|https://www.electronicshub.org/wireless-transmitter-and-receiver-using-rf-modules 
 
-# Description of components used
+### **Working Principle**
 
 ## Arduino Uno 
 
@@ -145,5 +145,3 @@ It consists of a current carrying coil which rotates under the influence of an e
 ![DC Motor](http://slideplayer.com/slide/5977324/20/images/5/a+Description+of+DC+motor+components.jpg)
 
                                                   Parts of a DC Motor
-
-### **Working Principle**
