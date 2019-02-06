@@ -23,17 +23,7 @@ Sourses of information-->
 
 **More reference for Shimon Robot:** https://qz.com/689827/moogfest-shimon-music-robot/
 
-
-2.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
-
-3.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
-Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA. 
-
-4.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
-
-5.https://www.youtube.com/watch?v=wdEAco2JqkQ A Shimon is a four-armed robot marimba player built at the Georgia Institute of Technology. He uses machine-learning programs, trained on music theory and a wide range of musical styles, to improvise melodies, sometimes playing chord structures that would be physically impossible for humans to hit.
-
-6.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
+https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
 
 ATmega's micro controller and few logic chips helps decoding the MIDI signals and drive the transistor.
 Audio modulated tesla coil operated by passing computer's analog audio signals to interrupter.
@@ -51,8 +41,13 @@ Program used
 MIDI Editing & Output - FL studio
 Programming - Visual studio 2015, Visual micro, Arduino IDE
 
-![Shimon The Robot Musician [1]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon_1920x552.jpg)
+3.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
 
-6.More reference for Shimon Robot: https://qz.com/689827/moogfest-shimon-music-robot/
+4.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
+Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA. 
+
+5.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
+
+
 
  
