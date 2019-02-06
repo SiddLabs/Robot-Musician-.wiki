@@ -42,7 +42,10 @@ Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, S
 
 4.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
 
-5.
+5.https://www.youtube.com/watch?v=wdEAco2JqkQ A Shimon is a four-armed robot marimba player built at the Georgia Institute of Technology. He uses machine-learning programs, trained on music theory and a wide range of musical styles, to improvise melodies, sometimes playing chord structures that would be physically impossible for humans to hit.
+
+![Shimon The Robot Musician [1]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon_1920x552.jpg)
+
+6.More reference for Shimon Robot: https://qz.com/689827/moogfest-shimon-music-robot/
 
  
-
