@@ -1,5 +1,5 @@
 # Gathering Pertinent information 
-# Robot Musician
+# Robot Musician🤖 
 
 ## Need Statement:
 
@@ -75,3 +75,8 @@ A microphone can be attached to Arduino. So you have to sing in the microphone, 
 ![Shimon The Robot [2]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon2_384.jpg)
 
 Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Along with a few other robotic musicians and musical cyborgs developed by Georgia Tech’s Robotic Musicianship group, Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains.
+
+
+![Automatic Temple drums](https://5.imimg.com/data5/HV/FR/MY-12468864/automatic-temple-drum-bell-500x500.jpg)
+
+2. Automatic Temple Drums 🥁 These drums are mechanical drums and used in temples since really old time to perform several rituals. They are automatic mechanical drums , thus won't be wrong to call "old day robot musician" 🤖 
