@@ -79,8 +79,10 @@ A microphone can be attached to Arduino. So you have to sing in the microphone, 
 
 
 ![Automatic Temple drums](https://5.imimg.com/data5/HV/FR/MY-12468864/automatic-temple-drum-bell-500x500.jpg)
+
 2. Automatic Temple Drums 🥁 : These drums are mechanical drums and used in temples since really old time to perform several rituals. They are automatic mechanical drums , thus won't be wrong to call "old day robot musician" 🤖
 
 
 ![Automatic Guitar Playing Robot ](https://i.ibb.co/MpV6pHC/Screen-Shot-2019-02-07-at-3-49-01-AM.png)
+
 3.Automatic Guitar Playing Robot 🎸 : One of the most creative projects that exist on robot musician is this great piece of work which is capable of playing whatever tune the user desires to hear , on guitar.
