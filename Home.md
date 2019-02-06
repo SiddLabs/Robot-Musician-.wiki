@@ -58,7 +58,14 @@ Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, S
  
 8.https://www.instructables.com/id/Arduino-Controlled-Robotic-Drum/ This project uses linear actuators (car door lock motors to be exact), and Arduinos with motor controller shields simply for ease of use and duplication.It is 100% automated and has the capability to produce relevant custom music. 
 
-9.
+9.https://www.instructables.com/id/Arduino-Based-Flute-Player-Machine/ About this project : 
+A project that combines art with engineering. 
+A machine that plays the flute. It controls notes using Arduino. Various tune or song can be programmed on Arduino, which Arduino plays on flute. There is no limit to use the Arduino controls that plays the flute. I tried the following ways to use it to play music 🎵 
+![Smart Flute using Arduino and Servos](https://ibb.co/9cQNdMn)
+Simply coding the song and playing it,
+Playing tones using a Random function. 
+A specific scale and rules can be defined on Arduino, such that it can compose (in realtime) and play a beautiful melody.
+A microphone can be attached to Arduino. So you have to sing in the microphone, Arduino detects the frequency and plays the flute such that it follows whatever note you sing.
 
 
 
@@ -66,7 +73,7 @@ Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, S
 
 
 
-Existing Solutions
+Existing Solutions 💯 
 
 ![Shimon The Robot [2]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon2_384.jpg)
 
