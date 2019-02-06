@@ -10,10 +10,10 @@ Robots are artificially intelligent machines that are meant to replicate the hum
 
 Benifits of Robot Musician:
 
-1.It reveals the bright and entertaining side of technology.
-2.It can be precise, efficient and supports multitasking.
-3.It can be used by people of almost any age group , from teenagers to adults.
-4.It can have custom tunes which user can select according to preference and play instrument for the same.
+1. It reveals the bright and entertaining side of technology.
+1. It can be precise, efficient and supports multitasking.
+1. It can be used by people of almost any age group , from teenagers to adults.
+1. It can have custom tunes which user can select according to preference and play instrument for the same.
 
 Sourses of information-->
 
