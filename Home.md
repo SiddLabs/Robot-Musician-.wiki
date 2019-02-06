@@ -1,4 +1,4 @@
-Pertinent information 
+Gathering Pertinent information 
 Robot Musician 
 
 Need Statement:
@@ -24,7 +24,7 @@ Sourses of information-->
 
 **More reference for Shimon Robot:** https://qz.com/689827/moogfest-shimon-music-robot/
 
-https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
+2.https://www.youtube.com/watch?v=5M5ao1D4jWo In this project the sound ( music ) produced is pure mechanical & electrical sound. Ofcourse, All instruments(except for the Tesla coil) are automatically controlled by computer's MIDI signal.
 
 ATmega's micro controller and few logic chips helps decoding the MIDI signals and drive the transistor.
 Audio modulated tesla coil operated by passing computer's analog audio signals to interrupter.
@@ -42,14 +42,32 @@ Program used
 MIDI Editing & Output - FL studio
 Programming - Visual studio 2015, Visual micro, Arduino IDE
 
-2.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
+3.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
 
-3.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
+4.https://www.youtube.com/watch?v=iL4rsxR5GnI This is a "performance" of Leroy Anderson's 1950 symphonic arrangement, with the typewriter percussion instrument played by a combination 1960s Smith Corona electric typewriter, custom PCB, Arduino, and a Macintosh computer.Idea, hardware and software design by Chris Gregg, Tufts University Computer Science Department. 
 Custom acrylic, laser-cut solenoid holders by Derek Seabury, Artisan's Asylum, Somerville, MA. 
 
-4.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
+5.https://www.youtube.com/watch?v=M18kSpiUdMM About this project : Arduino powered Polytonal Musical Tesla Coil(Paul and Eakin explain the work behind one of their recent projects, a mini, musical tesla coil that sings up to 10 voices at once)
 
-5.https://www.youtube.com/watch?v=n5OTpJgFdHI About this project: Automatic Servo controlled Xylophone 
+6.https://www.youtube.com/watch?v=n5OTpJgFdHI About this project: Automatic Servo controlled Xylophone 
 
  ![Xylophone using Arduino and Servos](https://cdn3.imggmi.com/uploads/2019/2/6/0f743675d223e43e917f1cb5e7045e36-full.png)
+
+7.https://www.youtube.com/watch?v=DtzvykU1vIg About this project : The device is a robot that can play a fully automated acustic guitar. The commands are transmitted by an android smartphone,that by the means of a terminal Bluetooth send the code to Arduino, this code corresponds to the song to perform. Arduino decodes the received code and processes the program corresponding to one of the tasks stored in memory, providing the actuators (motor steppers and servomotors) the necessary instructions for the correct function of the robot. The guitar is placed horizontally on a smooth and regular surface where all the handcrafted supports are to support the various actuators.
+
  
+8.https://www.instructables.com/id/Arduino-Controlled-Robotic-Drum/ This project uses linear actuators (car door lock motors to be exact), and Arduinos with motor controller shields simply for ease of use and duplication.It is 100% automated and has the capability to produce relevant custom music. 
+
+9.
+
+
+
+
+
+
+
+Existing Solutions
+
+![Shimon The Robot [2]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon2_384.jpg)
+
+Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Along with a few other robotic musicians and musical cyborgs developed by Georgia Tech’s Robotic Musicianship group, Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains.
