@@ -21,7 +21,7 @@ Sourses of information-->
 
 ![Shimon The Robot Musician [1]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon_1920x552.jpg)
 
-****************More reference for Shimon Robot: https://qz.com/689827/moogfest-shimon-music-robot/*************************
+****************More reference for Shimon Robot: https://qz.com/689827/moogfest-shimon-music-robot/
 
 
 2.https://www.youtube.com/watch?v=39YUvCqxPSs This is a project where a robot musician has been drawn out from floppy disks , several placed in a line and controlled using arduino. With the help of several alternating frequencies and thus producing alternate moments with different delays , we hear a catchy music tune.
