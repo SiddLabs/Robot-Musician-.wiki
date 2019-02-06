@@ -1,4 +1,4 @@
-# Gathering Pertinent information 
+# Gathering Pertinent information📚 
 # Robot Musician🤖 
 
 ## Need Statement:
@@ -9,7 +9,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 Robots are artificially intelligent machines that are meant to replicate the human brain. It’s 2019 and humans are not nomads anymore unlike the 1800 B.C , everyone is up to work and daily chores 24x7 , thus enabling the need for robots. Moreover people are becoming more inclined towards obtaining entertainment from technology. As we look forward and realize this , it is when Robotic Musician comes into play. Robot Musician is a machine that is designed in order to have these artificially intelligent music artists who can play whatever music the user wants to hear. It's not just normal music but these robots are specially designed to play instruments. They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments. They are usually based upon micro-controllers like Arduino and Raspberry Pi.Just like humans , robots come in every shape and size. Robot Musicians can be portable as well as non-mobile and are capable of playing miniature toy instruments and real life big instruments as well.  
 ![Robot Musician Animated Graphic-art ](https://cdn2.vectorstock.com/i/1000x1000/73/66/robot-musician-playing-guitar-and-singing-into-vector-22647366.jpg)
 
-### Benifits of Robot Musician:
+### Benifits of Robot Musician 🤖 🎵 🎹 🎸 :
 
 1. It reveals the bright and entertaining side of technology.
 1. It can be precise, efficient and supports multitasking.
@@ -74,9 +74,12 @@ A microphone can be attached to Arduino. So you have to sing in the microphone, 
 
 ![Shimon The Robot [2]](https://www.purdue.edu/convocations/wp-content/uploads/2016/06/Shimon2_384.jpg)
 
-Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Along with a few other robotic musicians and musical cyborgs developed by Georgia Tech’s Robotic Musicianship group, Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains.
-
+1. Shimon, the robotic marimba player, can listen to, understand, collaborate with, and surprise his human counterparts. Along with a few other robotic musicians and musical cyborgs developed by Georgia Tech’s Robotic Musicianship group, Shimon uses artificial intelligence and creativity algorithms to push musical experiences and outcomes to uncharted domains.
 
 ![Automatic Temple drums](https://5.imimg.com/data5/HV/FR/MY-12468864/automatic-temple-drum-bell-500x500.jpg)
 
-2. Automatic Temple Drums 🥁 These drums are mechanical drums and used in temples since really old time to perform several rituals. They are automatic mechanical drums , thus won't be wrong to call "old day robot musician" 🤖 
+2. Automatic Temple Drums 🥁 : These drums are mechanical drums and used in temples since really old time to perform several rituals. They are automatic mechanical drums , thus won't be wrong to call "old day robot musician" 🤖
+
+![Automatic Guitar Playing Robot ](https://i.ibb.co/MpV6pHC/Screen-Shot-2019-02-07-at-3-49-01-AM.png)
+
+3.Automatic Guitar Playing Robot 🎸 : One of the most creative projects that exist on robot musician is this great piece of work which is capable of playing whatever tune the user desires to hear , on guitar.
