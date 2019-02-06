@@ -100,7 +100,7 @@ A microphone can be attached to Arduino. So you have to sing in the microphone, 
 •	360 rotation servo motor 
 •	Micro-Speaker
 
-Working Principle
+### **Working Principle**
 
 DC motor: Working principle of a DC motor. A motor is an electrical machine which converts electrical energy into mechanical energy. The principle of working of a DC motor is that "whenever a current carrying conductor is placed in a magnetic field, it experiences a mechanical force".
 
