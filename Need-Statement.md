@@ -9,8 +9,9 @@ It has been observed in the last few days that there is scarcity of people aroun
 |---|---|---|---|
 |1.|What  kind of music would you want to hear? |EDM|objective|
 |2. |Do you want a whole band or a solo musical instrument?|Solo Musical Instrument|Objective|
-|3. |Do you want it to make it portable?|Yes|Objective|
-|4. |what should be the mode of power?|Electricty\Battery|objective|
+|3. |What number of options would you like to have in your playlist?| Two songs from every genre would work fine.|objective|
+|4. |Do you want the robot to allow modification and customisable tunes in music?|Yes, but mechanism for the same should be easy to use|objective|  
+|4. |Do you want it to make it portable?|Yes|Objective| 
 |5. |Do you want the system to be supported by artificial intelligence i.e voice recognition/ voice command?|not necessary|objective|
 |6.|How much playback time do you require in one go?|atleast 4 hours|constraint|
 |7.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
@@ -32,9 +33,10 @@ It has been observed in the last few days that there is scarcity of people aroun
 |sl.no|Objectives|
 |---|--|
 |1. |Supported by artificial intelligence i.e voice recognition|
-|2. | android app to operate the robot|
+|2. |android app to operate the robot|
 |3. |Different mood options (emojis) to play song accordingly|
-|4. |The instrument should play solo performance| | 
+|4. |The instrument should play solo performance| 
+|5. |Playlist to choose songs and tunes from| 
  
 ## priortize the identified design objectives(PCC)
 |0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
