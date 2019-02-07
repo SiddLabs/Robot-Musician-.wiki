@@ -43,9 +43,9 @@ It has been observed in the last few days that there is scarcity of people aroun
 |Mobility|1|***|1|02|
 |Artificial Intelligence|1|0|***|01|
  ## Rank the objectives in order of decreasing value of importance and list it
-Mobility
-Artificial Inteliigence
-Variety in instruments
+* Mobility
+* Artificial Inteliigence
+* Variety in instruments
 
 ## Problem defination version 1.1
 As per the clients need robot musician is to be prepared that is able to entertain large crowd ,can work on electricity\solar\battery.It can be able to play piano\keyboard\drum continously.
