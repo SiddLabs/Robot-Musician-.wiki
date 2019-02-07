@@ -26,7 +26,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |----|---|---|
 |1. |Many people like to hear wide variety of music like classical, rock, jazz, hip hop etc or combination of two or more. |Combination of different kinds of musical instruments so as to play all kinds of music.|
 |2. |People would not like other machinery noise produced apart from music|Good quality of mechanical components used to build the robot which can help eliminate the machinery sound.(servos, motors and springs).|
-|3. |As it for entertainment purpose people prefer attractive looking robots|Collection of sufficient number of selected songs/music.|
+|3. |As it for entertainment purpose people prefer attractive looking robots|An attractive looking outer body design with lightings|
 |4. |People would like to have a lengthy playlist of all their favourite songs/music|Collection of sufficient number of selected songs/music.|
 |5. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|
 
