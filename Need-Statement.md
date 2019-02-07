@@ -67,6 +67,6 @@ As per the client needs and over coming the constraints , the design of the robo
 2. Different mood options ( emojis ) to choose music
 3. An android app to operate the robot
 
-## Problem definition 1.3)
+## Problem definition 1.3
 
 As per the clients need a robot musician is to be prepared which can be mobile, has a playlist to allow user to choose songs from , is easy to carry (weight<8kgs) , minimum 4 hour playback time , has an android app to operate the robot and can play different songs according to the mood of user .
