@@ -38,8 +38,8 @@ It has been observed in the last few days that there is scarcity of people aroun
 |0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
 |---|---|--|--|--|
 |Variety in instruments|***|00|01|01|
-|Mobility|00|***|00|02|
-|Artificial intelligence|01|00|***|03|
+|Mobility|1|***|1|02|
+|Artificial intelligence|1|0|***|01|
  ## Rank the objectives in order of decreasing value of importance and list it
 1. kind of instrument to be played
 1. purpose of construction of robot
