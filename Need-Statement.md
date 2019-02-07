@@ -11,14 +11,15 @@ It has been observed in the last few days that there is scarcity of people aroun
 |2. |Do you want a whole band or a solo musical instrument?|Solo Musical Instrument|Objective|
 |3. |What number of options would you like to have in your playlist?| Two songs from every genre would work fine.|objective|
 |4. |Do you want the robot to allow modification and customisable tunes in music?|Yes, but mechanism for the same should be easy to use|objective|  
-|4. |Do you want it to make it portable?|Yes|Objective| 
-|5. |Do you want the system to be supported by artificial intelligence i.e voice recognition/ voice command?|not necessary|objective|
-|6.|How much playback time do you require in one go?|atleast 4 hours|constraint|
-|7.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
-|8.|Do you want a manual that explains how to use the robot?|yes,but it should be in layman language|constraint|
-|9.|How many different mood options ( emojis ) to choose music do you want?|Sad,Happy,Calm,Motivational,Romantic(5)|Function|
-|10.|Do you want an android app to operate the robot?|yes|function|
-|11.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
+|5. |Do you want it to make it portable?|Yes|Objective| 
+|6. |Do you want the system to be supported by artificial intelligence i.e voice recognition/ voice command?|not necessary|objective|
+|7.|How much playback time do you require in one go?|atleast 4 hours|constraint|
+|8.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
+|9.|Do you want a manual that explains how to use the robot?|yes,but it should be in layman language|constraint|
+|10.|How much are you willing to spend on the robot ?| not more than 10k|constraint|
+|10.|How many different mood options ( emojis ) to choose music do you want?|Sad,Happy,Calm,Motivational,Romantic(5)|Function|
+|11.|Do you want an android app to operate the robot?|yes|function|
+|12.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
@@ -50,16 +51,19 @@ It has been observed in the last few days that there is scarcity of people aroun
 * Variety in instruments
 
 ## Problem defination version 1.1
-As per the clients need robot musician is to be prepared that is able to entertain large crowd ,can work on electricity\solar\battery.It can be able to play piano\keyboard\drum continously.
+Design a robot that is mobile , has a playlist to allow user to choose songs gerne from and should have artificial intelligence and also allow user to choose music according to mood.
 
 ## 1.2 Identify contraints
-1. budget for construction of robot musician
-1. size of robot
-1. weight of the robot 
-1. place where the robot wil be placed
+1. Explaining the features and instructions set of operating the robot in a simple layman language user manual
+1. Playback time of robot ( in one go )
+1. Weight of the robot 
+1. Production cost
 
 ## Problem defination version 1.2
-As per the client needs a robot musician is to be made that is compact,weight less than 15kg the machine should meet the budget of 5000/- the machine can be mobile and can be placed outdoor\indoor to entertain audience.
+As per the client needs and over coming the constraints , the design of the robot should be such that it has a playlist to allow user to choose songs and should be easy to carry ( lightweight), should support a minimum 4 hour playback the and also should not cost more than rupees 10,000. 
 
-## Establishing the functions
-As per the clients need a robot musician is to be prepared which can be mobile,can give notifications regarding power down etc.It might also contain a built in sensors to start performing .The robot should play the instrument for atleast 5hours continously.
+## Establishing the functions 
+1. 
+## Problem definition 1.3)
+
+As per the clients need a robot musician is to be prepared which can be mobile,
