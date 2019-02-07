@@ -16,7 +16,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |7.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
 |8.|Do you want a manual that explains how to use the robot?|yes,but it should be in layman language|constraint|
 |9.|How many different mood options ( emojis ) to choose music do you want?|Sad,Happy,Calm,Motivational,Romantic(5)|Function|
-|10.|Do you want an android app to operate the robot?|yeah|function|
+|10.|Do you want an android app to operate the robot?|yes|function|
 |11.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
@@ -31,10 +31,10 @@ It has been observed in the last few days that there is scarcity of people aroun
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1.||
-|2. ||
-|3. ||
-|4. ||
+|1. |Supported by artificial intelligence i.e voice recognition|
+|2. | android app to operate the robot|
+|3. |Different mood options (emojis) to play song accordingly|
+|4. |The instrument should play solo performance| | 
  
 ## priortize the identified design objectives(PCC)
 |0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
