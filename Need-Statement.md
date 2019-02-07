@@ -63,7 +63,10 @@ Design a robot that is mobile , has a playlist to allow user to choose songs ger
 As per the client needs and over coming the constraints , the design of the robot should be such that it has a playlist to allow user to choose songs and should be easy to carry ( lightweight), should support a minimum 4 hour playback the and also should not cost more than rupees 10,000. 
 
 ## Establishing the functions 
-1. 
+1. Having an interactive language with the user
+2. Different mood options ( emojis ) to choose music
+3. An android app to operate the robot
+
 ## Problem definition 1.3)
 
-As per the clients need a robot musician is to be prepared which can be mobile,
+As per the clients need a robot musician is to be prepared which can be mobile, has a playlist to allow user to choose songs from , is easy to carry (weight<8kgs) , minimum 4 hour playback time , has an android app to operate the robot and can play different songs according to the mood of user .
