@@ -1,4 +1,4 @@
-### Need Statement: 
+###Need Statement: 
 It has been observed in the last few days that there is scarcity of people around the campus who can actually produce catchy tunes for the cultural events which are occasionally held at KLETECH. Also since we have humongous and phenomenal technology all over the campus , why not play with technology to reach the intersection of entertainment , music , technology and Artificial Intelligence. Thus Its need of the hour to fuse all these , eventually innovating to develop a smart robot musician.
 
 ##  Designers:Siddhant ,Suraj, Anusha, Swathi
