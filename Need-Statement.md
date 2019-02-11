@@ -12,7 +12,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |3. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
 |4. |Do you want barrels to be present on the flute ? If yes , Then what should be the preferred colour and material?|Yes barrels are necessary since they will help to differentiate notes and finger holes , red coloured barrels made out of plastic are fine|objective|
 |5. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
-|6. |Do you want the system to be supported by artificial intelligence i.e voice recognition/ voice command?|not necessary|objective|
+|6. |Do you want arrangements of soundproof casing for the inner machinery(To avoid any noise produced by the motors(servos)?|Yes The sound of flute should be crystal clear as it reaches the ears , so there should not be any noise due to the machinery|objective|
 |7.|How much playback time do you require in one go?|atleast 4 hours|constraint|
 |8.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
 |9.|Do you want a manual that explains how to use the robot?|yes,but it should be in layman language|constraint|
