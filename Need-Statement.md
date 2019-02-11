@@ -9,9 +9,9 @@ It has been observed in the last few days that there is scarcity of people aroun
 |---|---|---|---|
 |1.|What Instrument do you the robot to play ? |The robot should play a flute|objective|
 |2. |How many finger holes (notes) would you like to have ?|Just like a traditional Indian Flute 6 finger holes are fine. |Objective|
-|3. |Do you want barrels to be present on the flute ? If yes , Then what should be the preferred colour and material?|Yes barrels are necessary since they will help to differentiate notes and finger holes , red coloured barrels made out of plastic are fine|objective|
-|4. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
-|5. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
+|3. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
+|4. |Do you want barrels to be present on the flute ? If yes , Then what should be the preferred colour and material?|Yes barrels are necessary since they will help to differentiate notes and finger holes , red coloured barrels made out of plastic are fine|objective|
+|5. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
 |6. |Do you want the system to be supported by artificial intelligence i.e voice recognition/ voice command?|not necessary|objective|
 |7.|How much playback time do you require in one go?|atleast 4 hours|constraint|
 |8.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
