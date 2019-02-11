@@ -16,13 +16,14 @@ It has been observed in the last few days that there is scarcity of people aroun
 |7. |Do you want arrangements of soundproof casing for the inner machinery(To avoid any noise produced by the motors(servos)?|Yes The sound of flute should be crystal clear as it reaches the ears , so there should not be any noise due to the machinery|objective|
 |9. |What scale you want the flute to play upon(scale denotes the starting frequency)?|The flute should be tuned in a manner to be playable at "C4" ( 260.63 ± 0 ) scale |Constraint|
 |8. |What is desired length of the flute ?|It should be 12-15 inches ( Length = c/2f , C is the speed of sound ,f is frequency = in case of  C4 flute 523Hz , So length from blowing hole to open end will become around 33 cm)|constraint|
-|9. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in          a 4 x 4 inches box to bring more area of the flute into light|constraint|
-|10.|How large do you want the embouchure hole to be ?(The whole from which air is blown,The larger the embouchure hole, the larger the sound from the flute, while smaller holes tend to sweeten the tone)|The embouchure hole should be slightly bigger than finger hole but still size should remain comparable to finger holes|constraint|
-|9. |what should be the dead weight of the robotic flute?|less than 1 kg|constraint|
-|10.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
-|11.|How much are you willing to spend on the robot ?| not more than 3k|constraint|
-|13.|Do you want an android app to operate the flute? (To switch between tunes , play , pause etc.)|yes|function|
-|14.||Do you want a feature where you can play any random tunes? ( Using AI and calling a random function )|Yes,It would be interesting to hear the robotic flute playing random tunes on its own|function|
+|10. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in          a 4 x 4 inches box to bring more area of the flute into light|constraint|
+|11.|How large do you want the embouchure hole to be ?(The whole from which air is blown,The larger the embouchure hole, the larger the sound from the flute, while smaller holes tend to sweeten the tone)|The embouchure hole should be slightly bigger than finger hole but still size should remain comparable to finger holes|constraint|
+|12. |what should be the dead weight of the robotic flute?|less than 1 kg|constraint|
+|13.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
+|14.|How much are you willing to spend on the robot ?| not more than 3k|constraint|
+|15.|Do you want an android app to operate the flute? (To switch between tunes , play , pause etc.)|yes|function|
+|16.|Do you want a feature where you can play any random tunes? ( Using AI and calling a random function )|Yes,It would be interesting to hear the robotic flute playing random tunes on its own|function|
+|17.|Would you like to have a feature where you can control a digital piano using flute? ( Musical Instrument Digital Interface )|Yes, that feature will surely benefit us as we will have opportunity to play one more instrument |function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
