@@ -17,7 +17,8 @@ It has been observed in the last few days that there is scarcity of people aroun
 |9. |What scale you want the flute to play upon(scale denotes the starting frequency)?|The flute should be tuned in a manner to be playable at "C4" ( 260.63 ± 0 ) scale |Constraint|
 |8. |What is desired length of the flute ?|It should be 12-15 inches ( Length = c/2f , C is the speed of sound ,f is frequency = in case of  C4 flute 523Hz , So length from blowing hole to open end will become around 33 cm)|constraint|
 |9. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in          a 4 x 4 inches box to bring more area of the flute into light|constraint|
-|9. |what should be the dead weight of the robot?|less than 1 kgs|constraint|
+|10.|How large do you want the embouchure hole to be ?(The whole from which air is blown,The larger the embouchure hole, the larger the sound from the flute, while smaller holes tend to sweeten the tone)|The embouchure hole should be slightly bigger than finger hole but still size should remain comparable to finger holes|constraint|
+|9. |what should be the dead weight of the robot?|less than 1 kg|constraint|
 |10.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
 |11.|How much are you willing to spend on the robot ?| not more than 3k|constraint|
 |13.|Do you want an android app to operate the robot?|yes|function|
