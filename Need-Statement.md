@@ -6,7 +6,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 ###  Clients:SSC of KLETECH
 
 |Sl.no|Questions to be asked|Answers|Category|
-|---|------|-----|-----|
+|---|-----------------|------------|-----------|
 |1.|What Instrument do you the robot to play ? |The robot should play a flute|objective|
 |2. |How many finger holes (notes) would you like to have ?|Just like a traditional Indian Flute 6 finger holes are fine. |Objective|
 |3. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
