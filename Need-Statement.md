@@ -18,11 +18,11 @@ It has been observed in the last few days that there is scarcity of people aroun
 |8. |What is desired length of the flute ?|It should be 12-15 inches ( Length = c/2f , C is the speed of sound ,f is frequency = in case of  C4 flute 523Hz , So length from blowing hole to open end will become around 33 cm)|constraint|
 |9. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in          a 4 x 4 inches box to bring more area of the flute into light|constraint|
 |10.|How large do you want the embouchure hole to be ?(The whole from which air is blown,The larger the embouchure hole, the larger the sound from the flute, while smaller holes tend to sweeten the tone)|The embouchure hole should be slightly bigger than finger hole but still size should remain comparable to finger holes|constraint|
-|9. |what should be the dead weight of the robot?|less than 1 kg|constraint|
+|9. |what should be the dead weight of the robotic flute?|less than 1 kg|constraint|
 |10.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
 |11.|How much are you willing to spend on the robot ?| not more than 3k|constraint|
-|13.|Do you want an android app to operate the robot?|yes|function|
-|14.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
+|13.|Do you want an android app to operate the flute? (To switch between tunes , play , pause etc.)|yes|function|
+|14.||Do you want a feature where you can play any random tunes? ( Using AI and calling a random function )|Yes,It would be interesting to hear the robotic flute playing random tunes on its own|function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
@@ -36,7 +36,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1. |Supported by artificial intelligence i.e voice recognition|
+|1. ||
 |2. |android app to operate the robot|
 |3. |Different mood options (emojis) to play song accordingly|
 |4. |The instrument should play solo performance| 
