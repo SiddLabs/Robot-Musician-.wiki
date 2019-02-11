@@ -24,6 +24,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |15.|Do you want an android app to operate the flute? (To switch between tunes , play , pause etc.)|yes|function|
 |16.|Do you want a feature where you can play any random tunes? ( Using AI and calling a random function )|Yes,It would be interesting to hear the robotic flute playing random tunes on its own|function|
 |17.|Would you like to have a feature where you can control a digital piano using flute? ( Musical Instrument Digital Interface )|Yes, that feature will surely benefit us as we will have opportunity to play one more instrument |function|
+|18.|Do you want the flute to detect  music ( tune of particular frequency) with the help of microphone , record it's frequency ( doppler wave ) and store it in memory , to play it on flute whenever the user desires | Yes , since it will allow us to record and play any tune we want on flute , it would be great|function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
