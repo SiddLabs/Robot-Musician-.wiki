@@ -1,5 +1,5 @@
 ### Need Statement: 
-It has been observed in the last few days that there is scarcity of people around the campus who can actually produce catchy tunes for the cultural events which are occasionally held at KLETECH.They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments.Also since we have humongous and phenomenal technology all over the campus , why not play with technology to reach the intersection of entertainment , music , technology and Artificial Intelligence. Thus Its need of the hour to fuse all these , eventually innovating to develop a smart robot musician.
+It has been observed in the last few days that there is scarcity of people around the campus who can actually produce catchy tunes for the cultural events which are occasionally held at KLETECH.They can be of several kinds , just like a great orchestra has musicians playing different instruments, same stays true in the world of robots too. Its upto the creator what instrument he wants the robot to play , from guitar to banjo , these smart creatures can play a lot of different instruments. In the cultural events held at KLE TECH , soothing instrumental background music is required to be played during transitions from one stage performance to other. When it comes to playing soothing instrumental music , what would be better than mingling the notes on a flute? Also since we have humongous and phenomenal technology all over the campus , why not play with technology to reach the intersection of entertainment , music , technology and Artificial Intelligence. Thus Its need of the hour to fuse all these , eventually innovating to develop a smart robot musician or robot flute.
 
 ##  Designers:Siddhant ,Suraj, Anusha, Swathi
 
@@ -11,15 +11,19 @@ It has been observed in the last few days that there is scarcity of people aroun
 |2. |How many finger holes (notes) would you like to have ?|Just like a traditional Indian Flute 6 finger holes are fine. |Objective|
 |3. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
 |4. |Do you want barrels to be present on the flute ? If yes , Then what should be the preferred colour and material?|Yes barrels are necessary since they will help to differentiate notes and finger holes , red coloured barrels made out of plastic are fine|objective|
-|5. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
-|6. |Do you want arrangements of soundproof casing for the inner machinery(To avoid any noise produced by the motors(servos)?|Yes The sound of flute should be crystal clear as it reaches the ears , so there should not be any noise due to the machinery|objective|
-|7.|How much playback time do you require in one go?|atleast 4 hours|constraint|
-|8.|what should be the dead weight of the robot?|less than 8 kgs|constraint|
-|9.|Do you want a manual that explains how to use the robot?|yes,but it should be in layman language|constraint|
-|10.|How much are you willing to spend on the robot ?| not more than 10k|constraint|
-|10.|How many different mood options ( emojis ) to choose music do you want?|Sad,Happy,Calm,Motivational,Romantic(5)|Function|
-|11.|Do you want an android app to operate the robot?|yes|function|
-|12.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
+|5. | What material do you want the flute to be made up of ? ( Since different materials result in different note-frequency flutes ) |The flute should be made up of PVC|objective|
+|6. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
+|7. |Do you want arrangements of soundproof casing for the inner machinery(To avoid any noise produced by the motors(servos)?|Yes The sound of flute should be crystal clear as it reaches the ears , so there should not be any noise due to the machinery|objective|
+|8. |What is desired length of the flute ?|It should be 17-19 inches|constraint|
+|9. |What scale you want the flute to play upon(scale denotes the starting frequency)?|The flute should be tuned in a manner to be playable at "C" ( 260.63 ± 0 ) scale |Constraint|
+|9. |what should be the dead weight of the robot?|less than 1 kgs|constraint|
+
+|10.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
+|11.|How much are you willing to spend on the robot ?| not more than 3k|constraint|
+
+|12.||Function|
+|13.|Do you want an android app to operate the robot?|yes|function|
+|14.|Do you want the robot to have an interactive language with the user?|yes , but language must be english. |function|
 
 ## Obtain the information through the basic survey and the customer interaction and arrived at these requirement 
 |sl.no|observation and lit.survey|requirements|
