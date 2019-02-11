@@ -34,13 +34,16 @@ It has been observed in the last few days that there is scarcity of people aroun
 |3. |As it is for entertainment purpose people prefer attractive looking robots|An attractive looking outer body design with lightings|
 |4. |People would like to have a lengthy playlist of all their favourite songs/music|Collection of sufficient number of selected songs/music.|
 |5. | People seem to be inclined towards recording their own music and playing it on the instrument by means of artificial intelligence ( custom tunes recording and playing on instrument ) | Adding microphone to flute to record music desired by user and play it on flute itself|
-|5. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|
+|6. | Out of all the different kinds of flutes available in market , people prefer 6 finger hole indian traditional flute which is side blown| Make a side-blown , six finger hole flute|
+|7. | Different people like playing flutes tuned at different scales such as E scale or C scale , G scale but most commonly and best played is C scale | Make a flute tuned at C scale|
+|8. | People like their flute to be able to produce loud and clear sound | Make a wider air blowing hole (  embouchure hole ) so as to have a more loud sound | 
+|9. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|
 
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
 |1. ||
-|2. |android app to operate the robot|
+|2. |an|
 |3. |Different mood options (emojis) to play song accordingly|
 |4. |The instrument should play solo performance| 
 |5. |Playlist to choose songs and tunes from| 
