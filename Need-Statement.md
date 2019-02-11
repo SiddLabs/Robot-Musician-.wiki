@@ -42,12 +42,12 @@ It has been observed in the last few days that there is scarcity of people aroun
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1. ||
-|2. |an|
-|3. |Different mood options (emojis) to play song accordingly|
-|4. |The instrument should play solo performance| 
-|5. |Playlist to choose songs and tunes from| 
- 
+|1. |android app to operate the robot|
+|2. |Playlist to choose songs and tunes from|
+|3. |flute should have noise free crystal clear music (sound proof casing of machinery)|
+|4. |Flute should be made up of PVC pipe so as produce the desired sound.|
+|5. |Flute should be having desired kind of barrels.| 
+|6. |A traditional flute with 6 nodes| 
 ## priortize the identified design objectives(PCC)
 |0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
 |---|---|--|--|--|
