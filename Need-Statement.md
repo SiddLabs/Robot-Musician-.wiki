@@ -7,8 +7,8 @@ It has been observed in the last few days that there is scarcity of people aroun
 
 |Sl.no|Questions to be asked|Answers|Category|
 |---|---|---|---|
-|1.|What  kind of music would you want to hear? |EDM|objective|
-|2. |Do you want a whole band or a solo musical instrument?|Solo Musical Instrument|Objective|
+|1.|What Instrument do you the robot to play ? |The robot should play a flute|objective|
+|2. |How many finger holes (notes) would you like to have ?|Just like a traditional Indian Flute 6 finger holes are fine. |Objective|
 |3. |What number of options would you like to have in your playlist?| Two songs from every genre would work fine.|objective|
 |4. |Do you want the robot to allow modification and customisable tunes in music?|Yes, but mechanism for the same should be easy to use|objective|  
 |5. |Do you want it to make it portable?|Yes|Objective| 
