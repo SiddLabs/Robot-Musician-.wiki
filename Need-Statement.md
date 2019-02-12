@@ -43,11 +43,15 @@ It has been observed in the last few days that there is scarcity of people aroun
 |sl.no|Objectives|
 |---|--|
 |1. |Make a robotic flute that can be controlled by android app |
-|2. |Make a robotic flute that |
-|3. |flute should have noise free crystal clear music (sound proof casing of machinery)|
-|4. |Flute should be made up of PVC pipe so as produce the desired sound.|
-|5. |Flute should be having desired kind of barrels.| 
-|6. |A traditional flute with 6 nodes| 
+|2. |Make a robotic flute that|
+|3. |Flute should have noise free crystal clear music (sound proof casing of machinery)|
+|4. |Flute should be having desired kind of barrels|
+Flute should be made up of PVC pipe so as produce the sound of desired frequency|
+|5. |
+|6. |
+|7. |Design of the flute should be side blown|
+|8. |A traditional Indian flute with 6 nodes| 
+|9. |
 ## priortize the identified design objectives(PCC)
 |0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
 |---|---|--|--|--|
