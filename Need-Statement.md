@@ -46,7 +46,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |2. |Make a robotic flute that|
 |3. |Flute should have noise free crystal clear music (sound proof casing of machinery)|
 |4. |Flute should be having desired kind of barrels|
-Flute should be made up of PVC pipe so as produce the sound of desired frequency|
+|5. |Flute should be made up of PVC pipe so as produce the sound of desired frequency|
 |5. |
 |6. |
 |7. |Design of the flute should be side blown|
