@@ -70,18 +70,20 @@ Design a robotic flute that is side blown and has 6 finger holes, has a feature 
 
 ## 1.2 Identify constraints
 
-1.
-1.
-1.
-1. 
+1. The weight of the robot should be less than 1 kgs 
+1. Sizing the embouchure hole properly so as to get a clear and loud voice
+1. Length of the flute should be 12-15 inches
+1. Making a compact air blowing mechanism ( should fit in a 4 x 4 box )
+1. Maintaining the desired scale of the flute
 
 ## Problem defination version 1.2
-As per the client needs and over coming the constraints , the design of the robot should be such that it has a playlist to allow user to choose songs and should be easy to carry ( lightweight), should support a minimum 4 hour playback the and also should not cost more than rupees 10,000. 
+ 
+
 
 ## Establishing the functions 
-1. Having an interactive language with the user
-2. Different mood options ( emojis ) to choose music
-3. An android app to operate the robot
+1. 
+2. 
+3. 
 
 ## Problem definition 1.3
 
