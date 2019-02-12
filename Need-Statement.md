@@ -37,13 +37,13 @@ It has been observed in the last few days that there is scarcity of people aroun
 |6. | Out of all the different kinds of flutes available in market , people prefer 6 finger hole indian traditional flute which is side blown| Make a side-blown , six finger hole flute|
 |7. | Different people like playing flutes tuned at different scales such as E scale or C scale , G scale but most commonly and best played is C scale | Make a flute tuned at C scale|
 |8. | People like their flute to be able to produce loud and clear sound | Make a wider air blowing hole (  embouchure hole ) so as to have a more loud sound | 
-|9. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|
+|9. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|function|
 
 ## Identifing clients objectives
 |sl.no|Objectives|
 |---|--|
-|1. |android app to operate the robot|
-|2. |Playlist to choose songs and tunes from|
+|1. |Make a robotic flute that can be controlled by android app |
+|2. |Make a robotic flute that |
 |3. |flute should have noise free crystal clear music (sound proof casing of machinery)|
 |4. |Flute should be made up of PVC pipe so as produce the desired sound.|
 |5. |Flute should be having desired kind of barrels.| 
