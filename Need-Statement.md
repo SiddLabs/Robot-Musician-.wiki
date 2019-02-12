@@ -12,11 +12,11 @@ It has been observed in the last few days that there is scarcity of people aroun
 |3. |Do you want the flute to be end-blown , side-blown or rim-blown?| Side-blown flute is preferred over the other two|Objective| 
 |4. |Do you want barrels to be present on the flute ? If yes , Then what should be the preferred colour and material?|Yes barrels are necessary since they will help to differentiate notes and finger holes , red coloured barrels made out of plastic are fine|objective|
 |5. | What material do you want the flute to be made up of ? ( Since different materials result in different note-frequency flutes ) |The flute should be made up of PVC|objective|
-|6. |Do you want the robot to play different tunes on flute ?|Yes, but the mechanism to switch between tunes should be easy|objective|  
+|6. |Do you want the robot to play different tunes on flute ? |Yes, but the mechanism to switch between tunes should be easy|objective|  
 |7. |Do you want arrangements of soundproof casing for the inner machinery(To avoid any noise produced by the motors(servos)?|Yes The sound of flute should be crystal clear as it reaches the ears , so there should not be any noise due to the machinery|objective|
 |9. |What scale you want the flute to play upon(scale denotes the starting frequency)?|The flute should be tuned in a manner to be playable at "C4" ( 260.63 ± 0 ) scale |Constraint|
 |8. |What is desired length of the flute ?|It should be 12-15 inches ( Length = c/2f , C is the speed of sound ,f is frequency = in case of  C4 flute 523Hz , So length from blowing hole to open end will become around 33 cm)|constraint|
-|10. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in          a 4 x 4 inches box to bring more area of the flute into light|constraint|
+|10. |What are the size restrictions for the air-blowing mechanism ?|The air-blowing mechanism should be compact and fit in a 4 x 4 inches box to bring more area of the flute into light|constraint|
 |11.|How large do you want the embouchure hole to be ?(The whole from which air is blown,The larger the embouchure hole, the larger the sound from the flute, while smaller holes tend to sweeten the tone)|The embouchure hole should be slightly bigger than finger hole but still size should remain comparable to finger holes|constraint|
 |12. |what should be the dead weight of the robotic flute?|less than 1 kg|constraint|
 |13.|Do you want a manual that explains how to use the robotic flute?|yes,but it should be in layman language|constraint|
@@ -39,30 +39,31 @@ It has been observed in the last few days that there is scarcity of people aroun
 |8. | People like their flute to be able to produce loud and clear sound | Make a wider air blowing hole (  embouchure hole ) so as to have a more loud sound | 
 |9. |People would like to watch the performance in an open field for a gathering or on a stage for a concert (portable along with good backup)|A system powered by a powerfull battery which has good backup so as to make the robot portable|function|
 
-## Identifing clients objectives
+## Identifying clients objectives
 |sl.no|Objectives|
 |---|--|
 |1. |Make a robotic flute that can be controlled by android app |
-|2. |Make a robotic flute that|
-|3. |Flute should have noise free crystal clear music (sound proof casing of machinery)|
-|4. |Flute should be having desired kind of barrels|
-|5. |Flute should be made up of PVC pipe so as produce the sound of desired frequency|
-|5. |
-|6. |
+|2. |Flute should have noise free crystal clear music (soundproof casing of machinery)|
+|3. |Flute should be having the desired kind of barrels|
+|4. |Flute should be made up of PVC pipe so as produce the sound of desired frequency|
+|5. |Flute should be able to record and play different tunes|
+|6. |Flute should have a random mode , where it can play random tunes on its own|
 |7. |Design of the flute should be side blown|
 |8. |A traditional Indian flute with 6 nodes| 
-|9. |
-## priortize the identified design objectives(PCC)
-|0bjectives|Variety in instruments| Mobility|Artificial intelligence|score|
-|---|---|--|--|--|
-|Variety in instruments|***|00|00|00|
-|Mobility|1|***|1|02|
-|Artificial Intelligence|1|0|***|01|
- ## Rank the objectives in order of decreasing value of importance and list it
-* Mobility
-* Artificial Inteliigence
-* Variety in instruments
 
+## prioritize the identified design objectives(PCC)
+|0bjectives|Side-blown design with 6 nodes|PVC material|record and play feature|score|
+|---|---|--|--|--|
+|Side-blown design with 6 nodes |***|01|01|2|
+|PVC material|0|***|0|0|
+|record and play feature|0|1|0|***|01|
+
+
+ ## Rank the objectives in order of decreasing value of importance and list it
+* 
+* 
+* 
+  
 ## Problem defination version 1.1
 Design a robot that is mobile , has a playlist to allow user to choose songs gerne from and should have artificial intelligence and also allow user to choose music according to mood.
 
