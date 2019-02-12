@@ -64,14 +64,16 @@ It has been observed in the last few days that there is scarcity of people aroun
 * record and play feature
 * PVC material
   
-## Problem defination version 1.1
-Design a robot that is mobile , has a playlist to allow user to choose songs gerne from and should have artificial intelligence and also allow user to choose music according to mood.
+## Problem definition version 1.1
 
-## 1.2 Identify contraints
-1. Explaining the features and instructions set of operating the robot in a simple layman language user manual
-1. Playback time of robot ( in one go )
-1. Weight of the robot 
-1. Production cost
+Design a robotic flute that is side blown and has 6 finger holes, has a feature to allow the user to record and play music, and should have PVC material.
+
+## 1.2 Identify constraints
+
+1.
+1.
+1.
+1. 
 
 ## Problem defination version 1.2
 As per the client needs and over coming the constraints , the design of the robot should be such that it has a playlist to allow user to choose songs and should be easy to carry ( lightweight), should support a minimum 4 hour playback the and also should not cost more than rupees 10,000. 
