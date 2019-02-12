@@ -56,7 +56,7 @@ It has been observed in the last few days that there is scarcity of people aroun
 |---|---|--|--|--|
 |Side-blown design with 6 nodes |***|01|01|2|
 |PVC material|0|***|0|0|
-|record and play feature|0|1|0|***|01|
+|record and play feature|0|1|***|0|
 
 
  ## Rank the objectives in order of decreasing value of importance and list it
