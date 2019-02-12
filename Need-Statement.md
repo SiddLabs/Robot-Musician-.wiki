@@ -76,15 +76,20 @@ Design a robotic flute that is side blown and has 6 finger holes, has a feature 
 1. Making a compact air blowing mechanism ( should fit in a 4 x 4 box )
 1. Maintaining the desired scale of the flute
 
-## Problem defination version 1.2
+## Problem definition version 1.2
+Design a cost effective and easy to carry(1kg) robotic fluet with desired scaling and lenght made up of PVC material supported by compact air blowing mechanism that is side blown and has 6 finger holes,has a feature to allow the user to record and play music, and should have PVC material.
+
+
  
 
 
 ## Establishing the functions 
-1. 
-2. 
-3. 
+1. MIDI-Musical instrument digital interface.
+2.An andriod app which can control the operations from the commander.
+3..Portability(powered by battery)
+4.  Enabling a pre recording system of music which supported by a microphone and a program which reads the doppler frequency of music.
+
 
 ## Problem definition 1.3
 
-As per the clients need a robot musician is to be prepared which can be mobile, has a playlist to allow user to choose songs from , is easy to carry (weight<8kgs) , minimum 4 hour playback time , has an android app to operate the robot and can play different songs according to the mood of user .
+Design a   
