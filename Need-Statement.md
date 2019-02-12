@@ -56,13 +56,13 @@ It has been observed in the last few days that there is scarcity of people aroun
 |---|---|--|--|--|
 |Side-blown design with 6 nodes |***|01|01|2|
 |PVC material|0|***|0|0|
-|record and play feature|0|1|***|0|
+|record and play feature|0|1|***|1|
 
 
  ## Rank the objectives in order of decreasing value of importance and list it
-* 
-* 
-* 
+* Side-blown design with 6 nodes
+* record and play feature
+* PVC material
   
 ## Problem defination version 1.1
 Design a robot that is mobile , has a playlist to allow user to choose songs gerne from and should have artificial intelligence and also allow user to choose music according to mood.
