@@ -86,8 +86,7 @@ Design a cost effective and easy to carry(1kg) robotic fluet with desired scalin
 ## Establishing the functions 
 1. MIDI-Musical instrument digital interface.
 2. An android app which can control the operations from the commander.
-3.Portability(powered by battery)
-4.  Enabling a pre recording system of music which supported by a microphone and a program which reads the doppler frequency of music.
+3.  Enabling a pre recording system of music which supported by a microphone and a program which reads the doppler frequency of music.
 
 
 ## Problem definition 1.3
