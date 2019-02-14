@@ -91,4 +91,4 @@ Design a cost effective and easy to carry(1kg) robotic fluet with desired scalin
 
 ## Problem definition 1.3
 
-Design a   
+Design a Robotic fluit that is cost effective , easy to carry ,with desired length and scaling  , is MIDI enabled, an Android app that controls the fluit and has a pre recording system that allows it to play any recorded tune in flute .
