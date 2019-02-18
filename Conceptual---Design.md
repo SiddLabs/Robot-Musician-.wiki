@@ -1,10 +1,9 @@
-# Use case diagram to represent the above system ⬇️ 
+# # Use case diagram to represent the above system ⬇️ 
 
 ![system](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%203.15.01%20AM.png?raw=true)
 
+# Task : Functional structure (Write detailed system subfunctions for each use case)
 ## User Interaction - System Behaviour 
-
-1) Power On the 
 
 S.no | User Action (Use Case) | Macine Response ( Subfunction )
 -----|-------------|----------------
@@ -21,7 +20,7 @@ S.no | User Action (Use Case) | Macine Response ( Subfunction )
 | |User selects tune| a tune gets selected
 | | | Next tune starts playing
 
-## Black Box
+# Task : List the inputs, outputs of the system and represent black box model
 
 Input| Output
 -----|-------
@@ -31,13 +30,15 @@ Hardcode tuning | Audible Sound/tune
 
 ![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/1.jpeg?raw=true)
 
-## Glass Box representation :
+# Task : write the glass box representation of the above system
 
 
 
 
 
-# Morphological Chart
+
+Task : Draw Morphological chart by exploring the other alternative means of achieving the subfunctions.
+
 
 ![mc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%204.33.11%20AM.png?raw=true)
 
