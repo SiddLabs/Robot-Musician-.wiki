@@ -4,13 +4,20 @@
 
 ## User Interaction - System Behaviour
 
-S.no | User action | Machine action 
+# Use case
+
+![screenshot 11](https://user-images.githubusercontent.com/42490822/45250714-ae70fd80-b356-11e8-96e7-dbc9e1d514fa.png)
+
+# User Actions and Machine Actions 🤖 
+
+1) Power On the 
+
+S.no | User Action (Use Case) | Macine Response ( Subfunction )
 -----|-------------|----------------
-1)|Press the start button |It completes the circuit
--|--|Energy starts flowing 
--|--|Machine turn on
-def
+1)|Starting the machine|Switch completes the circuit
+ --|--  |Energy starts flowing
 -|--|Display "Power on"
-2)|Press the switch off button|It breaks the circuit
--|--|Energy stops flowing
--|--|Display "Power off"
+2)|Make Selection Tune Library |flow of Signal
+-|--|digital input
+-|--|Display "tune selected_tunegname
+
