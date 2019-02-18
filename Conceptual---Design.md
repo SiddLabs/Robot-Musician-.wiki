@@ -41,4 +41,18 @@ Hardcode tuning | Audible Sound/tune
 
 ![mc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%204.33.11%20AM.png?raw=true)
 
+# Designs 
+
+
+### Design 1
+![thebest](https://github.com/SiddLabs/Robot-Musician-/blob/master/6.jpeg?raw=true)
+
+### Design 2
+![o](https://github.com/SiddLabs/Robot-Musician-/blob/master/5.jpeg?raw=true)
+
+### Design 3 
+![n](https://github.com/SiddLabs/Robot-Musician-/blob/master/3.jpeg?raw=true)
+
+### Design 4
+![m](https://github.com/SiddLabs/Robot-Musician-/blob/master/4.jpeg?raw=true)
 
