@@ -42,8 +42,7 @@ Task : Draw Morphological chart by exploring the other alternative means of achi
 
 ![mc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%204.33.11%20AM.png?raw=true)
 
-# Designs 
-
+# Task : In the above table draw the selection path of the concepts. 
 
 ### Design 1
 ![thebest](https://github.com/SiddLabs/Robot-Musician-/blob/master/6.jpeg?raw=true)
