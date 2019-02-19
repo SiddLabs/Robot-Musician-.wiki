@@ -20,6 +20,10 @@ S.no | User Action (Use Case) | Macine Response ( Subfunction )
 | |User selects tune| a tune gets selected
 | | | Next tune starts playing
 
+# Function Tree 🌲 
+
+![FT](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%202.37.46%20AM.png?raw=true)
+
 # Task : List the inputs, outputs of the system and represent black box model
 
 Input| Output
