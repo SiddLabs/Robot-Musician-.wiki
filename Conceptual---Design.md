@@ -5,7 +5,7 @@
 # Task : Functional structure (Write detailed system subfunctions for each use case)
 ## User Interaction - System Behaviour 
 
-S.no | User Action (Use Case) | Macine Response ( Subfunction )
+S.no | User Action (Use Case) | Machine Response ( Subfunction )
 -----|-------------|----------------
 1)|Starting the machine|Switch completes the circuit
  | |user press switch on key |Energy starts flowing
