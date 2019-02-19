@@ -36,10 +36,7 @@ Hardcode tuning | Audible Sound/tune
 
 # Task : write the glass box representation of the above system
 
-
-
-
-
+![gb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%206.58.57%20AM.png?raw=true)
 
 Task : Draw Morphological chart by exploring the other alternative means of achieving the subfunctions.
 
