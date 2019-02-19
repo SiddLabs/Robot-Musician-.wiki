@@ -28,12 +28,11 @@ S.no | User Action (Use Case) | Machine Response ( Subfunction )
 
 Input| Output
 -----|-------
-Electricty|Sound
-Instrument|Air        
-Hardcode tuning | Audible Sound/tune
+Electrical energy|Mechanichal energy
+Program/code(Data)|Making of tunes,Indicator        
+Air | Sound
 
-![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/1.jpeg?raw=true)
-
+![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%207.58.33%20AM.png?raw=true)
 # Task : write the glass box representation of the above system
 
 ![gb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%206.58.57%20AM.png?raw=true)
