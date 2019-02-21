@@ -29,7 +29,7 @@ Input| Output
 -----|-------
 Electrical energy|Mechanichal energy
 Program/code(Data)|Making of tunes,Indicator        
-Wind Enery | Sound
+Wind Energy | Sound
 
 ![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%207.58.33%20AM.png?raw=true)
 # Task : write the glass box representation of the above system
