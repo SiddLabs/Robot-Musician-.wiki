@@ -22,7 +22,7 @@ S.no | User Action (Use Case) | Machine Response ( Subfunction )
 
 # Function Tree 🌲 
 
-![FT](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-20%20at%201.16.00%20PM.png?raw=true)
+![FT](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-21%20at%2010.07.26%20AM.png?raw=true)
 # Task : List the inputs, outputs of the system and represent black box model
 
 Input| Output
@@ -54,4 +54,3 @@ Task : Draw Morphological chart by exploring the other alternative means of achi
 
 ### Design 4
 ![m](https://github.com/SiddLabs/Robot-Musician-/blob/master/4.jpeg?raw=true)
-
