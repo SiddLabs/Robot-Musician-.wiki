@@ -39,7 +39,7 @@ Wind Energy | Sound
 Task : Draw Morphological chart by exploring the other alternative means of achieving the subfunctions.
 
 
-![mc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%204.33.11%20AM.png?raw=true)
+![mc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-21%20at%2010.19.47%20AM.png?raw=true)
 
 # Task : In the above table draw the selection path of the concepts. 
 
