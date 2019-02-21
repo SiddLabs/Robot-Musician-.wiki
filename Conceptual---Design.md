@@ -22,15 +22,14 @@ S.no | User Action (Use Case) | Machine Response ( Subfunction )
 
 # Function Tree 🌲 
 
-![FT](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%202.37.46%20AM.png?raw=true)
-
+![FT](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-20%20at%201.16.00%20PM.png?raw=true)
 # Task : List the inputs, outputs of the system and represent black box model
 
 Input| Output
 -----|-------
 Electrical energy|Mechanichal energy
 Program/code(Data)|Making of tunes,Indicator        
-Air | Sound
+Wind Enery | Sound
 
 ![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%207.58.33%20AM.png?raw=true)
 # Task : write the glass box representation of the above system
