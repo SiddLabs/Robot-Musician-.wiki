@@ -31,7 +31,7 @@ Electrical energy|Mechanichal energy
 Program/code(Data)|Making of tunes,Indicator        
 Wind Energy | Sound
 
-![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%207.58.33%20AM.png?raw=true)
+![bb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-21%20at%2010.11.20%20AM.png?raw=true)
 # Task : write the glass box representation of the above system
 
 ![gb](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-02-19%20at%206.58.57%20AM.png?raw=true)
