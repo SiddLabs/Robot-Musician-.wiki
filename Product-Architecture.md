@@ -62,38 +62,39 @@
 
 |           |        | Node control|Air blowing unit| Air direction|
 |-----------|--------|------------|-----------|-----------|
-|User interface|Material|    no        |      no     |   no        |
+|User interface|Material|    no        |      Yes     |  Yes    |
 |           |Energy|      yes        | yes          |     yes      |
 |           |Data|      yes          |  yes         |      yes     |
-|           |Spatial|             |           |           |
+|           |Spatial|    NO         |      NO     |        NO   |
 
-* As the user gives the input about the music to be played it sends data to the and energy to the actuators how to work at the movement.
+* As the input is given by the User about the music to be played the data(Code) is sent to the Arduino and then energy is transferred to the actuators .
 
 |           |        | User interface|Air blowing unit|Air direction|
 |-----------|--------|------------|-----------|-----------|
 |Node control|Material|      No      |      No     |     No      |
 |           |Energy|     no         |     No      |       no    |
 |           |Data|          NO      |         NO  |    No       |
-|           |Spatial|             |           |           |
+|           |Spatial|       NO      |    Yes       |     Yes      |
 
-* The Node controller is totally sequestered from all other 3 subsystems thereby there's no transfer of Data, materiaal or energy
+* The Node controller is totally sequestered from all other 3 subsystems thereby there's no transfer of Data, material or energy
 
 |           |        | User interface|Node control|Air direction|
 |-----------|--------|------------|-----------|-----------|
-|Air blowing unit|Material|   NO         |     NO      |     NO      |
+|Air blowing unit|Material|   NO         |     Yes      |     Yes      |
 |           |Energy|     NO         |     NO      |     NO      |
 |           |Data|       NO         |     NO      |    NO       |
-|           |Spatial|             |           |           |
-*Even this part of the machine is secluded from the other sub-systems therefore no transfer of Data,material or Energy
+|           |Spatial|      No   |        Yes   |       Yes   |
 
-|           |        | User interface|Air blowing unit|Air blowing unit|
+*There is transfer of material in form of Air from the Blowing unit to the node Controller and even to Air direction system
+
+|           |        | User interface|node control|Air blowing unit|
 |-----------|--------|------------|-----------|-----------|
-|Air direction|Material|      NO      |    NO       |   NO        |
+|Air direction|Material|      NO      |    Yes      |   NO        |
 |           |Energy|    NO          |   NO        |      NO     |
 |           |Data|     NO           |    NO       |        NO   |
-|           |Spatial|             |           |           |
+|           |Spatial|      No       |   Yes        |    Yes       |
 
-*Even this part is totally isolated from the rest Sub-systems.
+*Only Node controller is getting material from Air direction controller.
  
  
  
