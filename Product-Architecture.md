@@ -50,6 +50,7 @@
 
 
 ## Component Hierarchy 
+![](https://raw.githubusercontent.com/SiddLabs/Robot-Musician-/master/heirarchy%20(2).png)
 
 ## Identified  list of subsystems
 |SL. NO|Sub system name|
