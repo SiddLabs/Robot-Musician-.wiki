@@ -6,7 +6,6 @@
 |ease of use|7|
 |Easy notes selection and visibility
 (example- presence of barrels )|6|
-|
 |greater Playback time|7|
 |user friendly user interface|7|
 |custom tunes availability|8|
@@ -19,7 +18,7 @@
 |Sound proof casing |7|++|+|Datum|--|
 |Ease of use|9|+|--|Datum|-|
 |Easy notes selection and visibility|6|+++|+|Datum|-|
-|greater Playback time|7||+|0|Datum|-|
+|greater Playback time|7|+|0|Datum|-|
 |user friendly user interface|7|++|++|Datum|+|
 |custom tunes availability|8|+++|+|Datum|0|
 |Portability|8|-|-|Datum|-|+|-|Datum|-|
