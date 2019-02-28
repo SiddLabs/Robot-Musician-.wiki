@@ -2,16 +2,26 @@
 
 |Objectives|Weightage|
 |----------|---------|
-|Sound proof Casing |7|
-|Ease of use|9|
-|Portability|8|
-|Use of standard|5|
+|Sound proof Casing |8|
+|ease of use|7|
+|Easy notes selection and visibility
+(example- presence of barrels )|6|
+|
+|greater Playback time|7|
+|user friendly user interface|7|
+|custom tunes availability|8|
+|Portability(compact product)|6|
+|Use of standard parts|6|
 |Cost|8|
 ## PUGH Chart
 |Objectives|Weightage|Design Idea I|Design Idea III|Design Idea II|Design Idea IV|
 |----------|---------|-------------|--------------|---------------|--------------|
 |Sound proof casing |7|++|+|Datum|--|
 |Ease of use|9|+|--|Datum|-|
+|Easy notes selection and visibility|6|
+|greater Playback time|7|
+|user friendly user interface|7|
+|custom tunes availability|8|
 |Portability|8|-|-|Datum|-|
 |Use of standard parts|5|-|-|Datum|-|
 |Cost|8|++|-|Datum|--|
