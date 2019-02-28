@@ -45,6 +45,9 @@
 |  4. |Portability|-8|As there is Huge compressed air tank it would be difficult to handle it.|
 | |Use of standard parts|-5|| 
 | |Cost|-16|Will be very expensive as we are using 6 air valves and air piston.|
+##  Selection of design
+Design-1
+![thebest](https://github.com/SiddLabs/Robot-Musician-/blob/master/6.jpeg?raw=true)
 
 
 
