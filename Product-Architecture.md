@@ -15,8 +15,8 @@
 ## PUGH Chart
 |Objectives|Weightage|Design Idea I|Design Idea III|Design Idea II|Design Idea IV|
 |----------|---------|-------------|--------------|---------------|--------------|
-|Sound proof casing |7|++|+|Datum|--|
-|Ease of use|9|+|--|Datum|-|
+|Sound proof casing |9|++|+|Datum|--|
+|Ease of use|8|+|--|Datum|-|
 |Easy notes selection and visibility|6|+++|+|Datum|-|
 |greater Playback time|7|+|0|Datum|-|
 |user friendly user interface|7|++|++|Datum|+|
@@ -31,15 +31,19 @@
 
 |Design Idea no.|Objective|Score given|Justification|
 |---------------|---------|-----------|-------------|
-| |Sound proof Casing |7|Since we are placing servos inside the noise reducing box and using brush-less air blower |
-| |Ease of Use|9|We are using android  app as user input interface|
-|  1. |Portability|-8|Since the part used in this design are quite delicate and unstable|
-| |Use of standard parts|-5|sine the air blown to the node has to be multi directional |
-| |Cost|16|NO use of expensive tools or materials|
+| |Sound proof Casing |9|The machine is all about producing crystal clear music tunes and our objective is to deliver it in the same manner , so to avoid any unnecessary machinery sound , its very crucial to make soundproof casing for machinery parts like servos, in design 1 executing this idea is very much possible.|
+| |Ease of Use|8|As per the client needs Ease of use is one of the most important factor since in bottomline ease of use is the basic building block and purpose for any machine in general , also we aim to provide the client with remote control system so as to keep things easy and simple for design 1|
+|Easy notes selection and visibility| To prepare arrangement of custom tunes , one needs to clearly understand the arrangement of notes and the separation among distinct notes should be clearly visible, due to presence of barrels in design 1 the task can be easily fulfilled|
+| |greater Playback time| Since the main parts are servos and blower , we can make an efficient machine and hence produce greater playback time due to less battery/power consumption as compared to other designs|
+| |user friendly user interface|Developing a remote control system and using indicator for current status makes it have a great friendly user interface|
+|custom tunes availability| The note control system on the design 1 and addition of microphone for tune detection enables it to have a custom tune feature which might not be possible in other designs|
+| |Portability|-8|Portability is given weightage equal to ease of use as it is equally important , our client might need to take the machine for performance on stage and since the whole project is for annual fest of KLE TECH , we have to ensure client the portablity and design 1 is quite portable due to simple parts , as compared to other designs|
+| |Use of standard parts|5|Standard parts need to be used , in order to keep it cost effective as per client demand and also we want to avoid any massive parts that can add to machinery noise|
+| |Cost|16|It all comes to cost in the end , and thus the use of expensive parts is avoided but quality is being sustained anyhow in low budget, no expensive part is being used.|
 | | | | |
-| |Sound proof Casing |7|We are using lever system in this noise produce is very less  |
+| |Sound proof Casing |7|All the servos (noise producing parts) need to be placed in soundproof casing in order to obtain pure crystal clear sound from flute.|
 | |Ease of Use|-18|Its quite difficult to operate, as when we want to change the music we need to change the Drum.|
-|  2. |Portability|-8|It's even not that portable as the system is quite large . |
+|  2. |Portability|-8|It' |
 | |Use of standard parts|-5|| 
 | |Cost|-8|Cost would be even high since we are using lever system|
 |||||
