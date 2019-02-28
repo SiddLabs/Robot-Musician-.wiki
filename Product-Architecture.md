@@ -29,10 +29,10 @@
 ## Justifications
 
 |Design Idea no.|Objective|Score given|Justification|
-|---------------|---------|-----------|-------------|
+|---------------|---------|------|-------------|
 | |Sound proof Casing |9|The machine is all about producing crystal clear music tunes and our objective is to deliver it in the same manner , so to avoid any unnecessary machinery sound , its very crucial to make soundproof casing for machinery parts like servos, in design 1 executing this idea is very much possible.|
 | |Ease of Use|8|As per the client needs Ease of use is one of the most important factor since in bottomline ease of use is the basic building block and purpose for any machine in general , also we aim to provide the client with remote control system so as to keep things easy and simple for design 1|
-|Easy notes selection and visibility| To prepare arrangement of custom tunes , one needs to clearly understand the arrangement of notes and the separation among distinct notes should be clearly visible, due to presence of barrels in design 1 the task can be easily fulfilled|
+| |Easy notes selection and visibility| | To prepare arrangement of custom tunes , one needs to clearly understand the arrangement of notes and the separation among distinct notes should be clearly visible, due to presence of barrels in design 1 the task can be easily fulfilled|
 | |greater Playback time| Since the main parts are servos and blower , we can make an efficient machine and hence produce greater playback time due to less battery/power consumption as compared to other designs|
 | |user friendly user interface|Developing a remote control system and using indicator for current status makes it have a great friendly user interface|
 |custom tunes availability| The note control system on the design 1 and addition of microphone for tune detection enables it to have a custom tune feature which might not be possible in other designs|
