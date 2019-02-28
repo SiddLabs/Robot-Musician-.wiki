@@ -4,8 +4,7 @@
 |----------|---------|
 |Sound proof Casing |8|
 |ease of use|7|
-|Easy notes selection and visibility
-(example- presence of barrels )|6|
+|Easy notes selection and visibility (example- presence of barrels )|6|
 |greater Playback time|7|
 |user friendly user interface|7|
 |custom tunes availability|8|
@@ -43,8 +42,12 @@
 | | | | |
 | |Sound proof Casing |7|All the servos (noise producing parts) need to be placed in soundproof casing in order to obtain pure crystal clear sound from flute.|
 | |Ease of Use|-18|Its quite difficult to operate, as when we want to change the music we need to change the Drum.|
-|  2. |Portability|-8|It' |
-| |Use of standard parts|-5|| 
+|  2. |Portability|-8|because of its much larger size , its very less portable and won't be efficient to carry around |
+| |Use of standard parts||-5|The parts used are expensive and availability is also less , we won't get readymade parts so it will make machine making process more complex and ineffective| 
+| |Easy notes selection and visibility| |Separation of notes is not very much visible|
+| |greater Playback time| | Since Power consumption is very high we will get less playback time and also we will not be able to play fast tunes| 
+| |user friendly user interface| | Its less user-friendly because of lack of interface and uses complex parts|
+| |custom tunes availability| |Very slim chances for enabling custom tunes due to difficult note control system|
 | |Cost|-8|Cost would be even high since we are using lever system|
 |||||
 | |Sound proof Casing|0| ---------|
