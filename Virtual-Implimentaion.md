@@ -1,3 +1,11 @@
+# 3D MODEL OF THE MACHINE
+![YO](https://github.com/SiddLabs/Robot-Musician-/blob/master/fLUTE%201.JPG?raw=true)
+
+# CIRCUIT DIAGRAM
+![c1](https://github.com/SiddLabs/Robot-Musician-/blob/master/CIRCUIT.JPG?raw=true)
+
+![c2](https://github.com/SiddLabs/Robot-Musician-/blob/master/circuit12.JPG?raw=true)
+
 # Flow chart
 
 ![a](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-11%20at%2010.46.29%20AM.png?raw=true)
