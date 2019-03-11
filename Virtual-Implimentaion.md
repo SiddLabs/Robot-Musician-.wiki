@@ -8,7 +8,7 @@
 # Table of components\parts: :wrench: 
 
 S. No. | Components or parts used| Mechanism| Links | quantity | Price |
--------|-------------------------|--------------------------------------|-----------|-------
+-------|-------------------------|------------|----------|----------------|-----------|-------
 1| The blower (or 4010 Cooling Fan)  | Provides automatic air blowing arrangement for instruments like flute|https://www.banggood.in/DC-12V-2-Pin-0_13A-50mm-Brushless-Turbine-Blower-Cooling-Fan-for-3D-Printer-p-1146208.html?p=I819082835968201510Z&cur_warehouse=CN| 1 | Rs 154 |
 2|SG-90 servo motors| Enables the desired moment at particular angle|https://www.electronicscomp.com/towerpro-sg90-9gm-micro-servo-motor?gclid=EAIaIQobChMI5vXkx5yo4AIVAh4rCh2dCQV3EAQYASABEgJFcPD_BwE| 8 |Rs 1360|
 3|Arduino Mega | Arduino is a micro-controller kit that can be used to control various devices| https://www.elprocus.com/arduino-basics-and-design/ | 1| Rs 930 |
