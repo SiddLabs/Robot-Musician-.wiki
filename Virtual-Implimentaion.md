@@ -8,8 +8,7 @@
 
 # Flow chart
 
-![a](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-11%20at%2010.46.29%20AM.png?raw=true)
-
+![tgggt5tfcwrfexe](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-14%20at%208.22.55%20AM.png?raw=true)
 
 # Bill of materials
 
