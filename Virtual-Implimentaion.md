@@ -1,6 +1,5 @@
 # 3D MODEL OF THE MACHINE
-![YO](https://github.com/SiddLabs/Robot-Musician-/blob/master/fLUTE%201.JPG?raw=true)
-
+![yy](https://github.com/SiddLabs/Robot-Musician-/blob/master/DSF.JPG?raw=true)
 # CIRCUIT DIAGRAM
 ![c1](https://github.com/SiddLabs/Robot-Musician-/blob/master/CIRCUIT.JPG?raw=true)
 
