@@ -25,3 +25,4 @@
 |8|Breadboard| plastic , copper ,iron| It is a construction base on which connections can be made|https://www.amazon.in/Generic-Sholderless-Breadboard-Prototyping-Arduino/dp/B0785FYNCF?tag=googinhydr18418-21&tag=googinkenshoo-21&ascsubtag=_k_EAIaIQobChMI9tnJx7X54AIVwRyPCh3DVA9WEAQYASABEgKdPvD_BwE_k_&gclid=EAIaIQobChMI9tnJx7X54AIVwRyPCh3DVA9WEAQYASABEgKdPvD_BwE |1| Rs 85 |
 |9|Flute| Wood |Work according to the air blowing mechanism and note relieve system | - |1 | Rs 174|
 |10|Arduino Cable| metal  and insulating rubber (plastic)| - | - | 1 | Rs 90 |
+|11|Rubber pipe | used as pipe for blower and also as flaps for the flute | -| - | 1 (3m ) | Rs45 | 
