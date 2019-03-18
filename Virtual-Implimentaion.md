@@ -6,8 +6,18 @@
 ![c2](https://github.com/SiddLabs/Robot-Musician-/blob/master/circuit12.JPG?raw=true)
 
 # Flow chart
+# Android app
+![3](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-18%20at%2010.39.53%20AM.png?raw=true)
 
-![tgggt5tfcwrfexe](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-14%20at%208.22.55%20AM.png?raw=true)
+# Blowing of air
+![5](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-18%20at%2010.38.26%20AM.png?raw=true)
+
+# Change of  flow of air direction.
+![4](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-18%20at%2010.39.25%20AM.png?raw=true)
+# Node control
+![3rc](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-18%20at%2010.41.32%20AM.png?raw=true)
+# Integration
+![6](https://github.com/SiddLabs/Robot-Musician-/blob/master/Screen%20Shot%202019-03-18%20at%2010.41.54%20AM.png?raw=true)
 
 # Bill of materials
 
