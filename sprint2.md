@@ -15,6 +15,7 @@
 |10|PCB and Arduino Mega2560 | 
 
 ## Working and objectives of the subsystem.
+![image](https://user-images.githubusercontent.com/47131206/57336437-7fa86280-7143-11e9-974c-d524c8c641e0.JPG)
 * The Bluetooth module is connected via MIT application 
 * User can choose among 3  songs and press the respective button to play
 * The selected option data is sent to Arduino IDE software to play the respective song  
