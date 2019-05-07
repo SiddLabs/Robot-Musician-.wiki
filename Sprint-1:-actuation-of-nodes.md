@@ -22,3 +22,4 @@
 * Specific sequencing of servo postions (0 and 90 degree) by arduino IDE sofware according to required music.
 # Program
 # Sub system model
+![](https://github.com/SiddLabs/Robot-Musician-/blob/master/IMG_20190507_230909.jpg)
