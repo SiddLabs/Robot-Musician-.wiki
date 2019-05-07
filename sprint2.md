@@ -1,7 +1,7 @@
-## SPRINT2
+## Sprint-2
 ## User Interface
 ### Fabrication plan:
-|sl.no|Materials used|
+|**Sl.no**|**Materials used**|
 |-----|--------------| 
 |1.|10 mm foam sheet|
 |2.| Nuts and Bolts|
@@ -15,7 +15,7 @@
 |10|PCB and Arduino Mega2560 | 
 
 ## Working and objectives of the subsystem.
-![image](https://user-images.githubusercontent.com/47131206/57336437-7fa86280-7143-11e9-974c-d524c8c641e0.JPG)
+
 * The Bluetooth module is connected via MIT application 
 * User can choose among 3  songs and press the respective button to play
 * The selected option data is sent to Arduino IDE software to play the respective song  
@@ -23,8 +23,8 @@
 ### Data interaction
 Music is played based on the input given by the user in the form of data so there is data interaction between the data flow subsystem and this subsystem.
 ## Program
-`/ Include the Servo library 
-#include <Servo.h> 
+// Include the Servo library 
+#include <Servo.h>
 // Declare the Servo pin 
 int servoPin1 = 3;
 int servoPin2 = 4; 
@@ -1749,3 +1749,4 @@ delay(500);}
 }
 
 ## Subsystem Model
+![image](https://user-images.githubusercontent.com/47131206/57336437-7fa86280-7143-11e9-974c-d524c8c641e0.JPG)
