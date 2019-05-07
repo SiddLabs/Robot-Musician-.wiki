@@ -1,6 +1,4 @@
-# SPRINT 3
-
-
+## SPRINT2
 ## User Interface
 ### Fabrication plan:
 |sl.no|Materials used|
