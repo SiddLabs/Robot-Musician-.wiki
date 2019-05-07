@@ -1,4 +1,4 @@
-## Sprint-2
+## SPRINT-2
 ## User Interface
 ### Fabrication plan:
 |**Sl.no**|**Materials used**|
