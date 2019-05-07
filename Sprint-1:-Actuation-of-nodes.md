@@ -21,6 +21,7 @@
 # Data interaction
 * Specific sequencing of servo postions (0 and 90 degree) by arduino IDE sofware according to required music.
 # Program
+# Seperate functions for all the 7 musical notes of the flute
 * // Include the Servo library 
 #include <Servo.h> 
 // Declare the Servo pin 
