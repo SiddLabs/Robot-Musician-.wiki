@@ -12,5 +12,4 @@
 ### Energy Interaction
 * The DC Air blower is supplied with 12V power source from the adapter.
 ### Data Interaction
-* The Relay which is connected with the Arduino is sent signal to Switch ON and OFF.
-* The input is even given from the APP we have created.
+* There's no input by system.
